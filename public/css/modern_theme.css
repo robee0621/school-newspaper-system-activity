@@ -1,0 +1,8 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(120deg,#f7fbff,#fff8f0); }
+.navbar { background: #6fb1ff; color: white; box-shadow: 0 2px 6px rgba(0,0,0,0.1); border-radius: 0 0 10px 10px;}
+.card { border-radius: 12px; box-shadow: 0 6px 18px rgba(100,140,255,0.08); }
+.school-badge { background: #ffdd57; padding: 6px 10px; border-radius: 8px; font-weight: 700; }
+.kid-hero { max-height: 200px; object-fit: cover; border-radius: 12px; }
+.btn-school { background: #47b0ff; color: white; border: none; }
+.notif-badge { background: #ff6b6b; color: white; padding: 4px 8px; border-radius: 12px; font-size: 12px; }
+.small-card { padding:12px; border-radius:8px; }
